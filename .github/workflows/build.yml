@@ -23,8 +23,7 @@ jobs:
         with:
           channel: 'stable'
 
-      - name: Create project
-        run: |
+      
           flutter create --platforms=android --org com.example --project-name koottuapp .
 
       - name: Build
