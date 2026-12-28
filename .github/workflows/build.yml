@@ -25,7 +25,7 @@ jobs:
 
       - name: Create project
         run: |
-          flutter create --platforms=android --org com.example --project-name koottuapp
+          flutter create --platforms=android --org com.example --project-name koottuapp.
 
       - name: Build
         working-directory: app
