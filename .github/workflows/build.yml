@@ -28,7 +28,7 @@ jobs:
           flutter create --platforms=android --org com.example --project-name koottuapp .
 
       - name: Build
-        working-directory: app
+        
         run: |
           flutter pub add firebase_core firebase_auth cloud_firestore
           flutter build apk --release
