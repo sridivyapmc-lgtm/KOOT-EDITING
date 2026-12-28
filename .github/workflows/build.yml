@@ -15,7 +15,7 @@ jobs:
       - name: Create project
         run: |
           flutter create 
---platforms=android --org com.example --project-name koottu app
+platforms=android --org com.example --project-name koottu app
           cp main.dart firebase_options.dart app/lib/
           rm -rf app/test
           sed -i 's|<application|<uses-permission android:name="android.permission.INTERNET"/>\n    <application|' app/android/app/src/main/AndroidManifest.xml
